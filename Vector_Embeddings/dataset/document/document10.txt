@@ -1,0 +1,4 @@
+Title: Using Learning Analytics Responsibly
+Category: Educational Technology
+
+Learning analytics uses educational data, such as quiz results and course activity, to understand learning progress. Teachers may use patterns in the data to identify learners who need support and evaluate course materials. Data should be accurate, relevant, protected, and interpreted carefully. A low score does not explain every reason a student is struggling. Institutions should be transparent about data collection and limit access to authorised people.
