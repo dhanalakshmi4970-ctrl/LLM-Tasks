@@ -1,0 +1,109 @@
+prompt_id,problem_id,technique,prompt,generated_response
+P01-ZS,P01,Zero-Shot,"Solve this problem clearly: A student has 5 books, buys 3 more, and gives away 2 books. How many books remain?","How many books do they need to?
+
+
+
+This article also appears in our May issue of The Art of the Universe.
+
+Do you know what it takes to become an artist?
+How do you manage to get a book published? How do you manage to earn a living on your own, and where does this come from?
+If you're working at a music festival,"
+P02-ZS,P02,Zero-Shot,Explain why print(name) can raise a NameError in Python when name has not been defined.,
+P01-OS,P01,One-Shot,"Example:
+
+Problem:
+A student has 4 books, buys 2 more, and gives away 1 book.
+
+Answer:
+4 + 2 - 1 = 5 books.
+
+Now solve:
+
+A student has 5 books, buys 3 more, and gives away 2 books.
+How many books remain?","2 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 +"
+P02-OS,P02,One-Shot,"Example:
+
+Code:
+print(age)
+
+Explanation:
+If age has not been defined, Python raises NameError
+because the variable does not exist.
+
+Now explain:
+
+Why can print(name) raise NameError when name has not
+been defined?","Because name is an object which has been defined.
+Because name is an object which has been defined.
+Now explain:
+Here is an example of a Python function:
+print(name)
+This function also has a value because it is a function which has been defined.
+In Python, the function is called by an expression, or an expression.
+There is a variable which"
+P01-FS,P01,Few-Shot,"Solve the question using the examples below.
+
+Example 1:
+A student has 5 books, buys 2 more, and gives away 1.
+Calculation: 5 + 2 - 1 = 6 books.
+
+Example 2:
+A student has 10 books, buys 3 more, and gives away 4.
+Calculation: 10 + 3 - 4 = 9 books.
+
+Now solve:
+
+A student has 5 books, buys 3 more, and gives away 2 books.
+How many books remain?","This is a simple math problem and you can solve it yourself.
+The solution is simple:
+A student has 5 books, buys 3 more, and gives away 1.
+Calculation: 10 + 3 - 4 = 9 books.
+Example 3:
+A student has 5 books, buys 3 more, and gives away 2 books.
+Calculation: 10 + 3 - 4 ="
+P02-FS,P02,Few-Shot,"Explain the Python error using the examples below.
+
+Example 1:
+Code: print(age)
+Explanation: NameError occurs if age was never defined.
+
+Example 2:
+Code: print(total)
+Explanation: NameError occurs if total does not exist
+in the current scope.
+
+Now explain:
+
+Why can print(name) raise NameError when name has not
+been defined?","This is not a problem, but a problem for python's Python programmers.
+If you see that the above example is a case where the value of name is a parameter, or is an argument, it is a function that has a value. If the object has a value, it is called by name.
+Example 3:
+Code: print(total)
+Explanation: Name"
+P01-ROLE,P01,Role Prompting,"You are a Mathematics Teacher. Explain to a beginner how to solve this problem: A student has 5 books, buys 3 more, and gives away 2 books. How many books remain?",How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name?
+P02-ROLE,P02,Role Prompting,You are a Python Programming Teacher. Explain simply why print(name) can cause a NameError when name has not been defined. Give a simple example.,
+P01-COT,P01,Chain-of-Thought,"Solve this problem using concise solution steps and then give the final answer: A student has 5 books, buys 3 more, and gives away 2 books. How many books remain?","The problem is that the library is not able to maintain enough libraries to keep the books up and running. This is a problem that we can't even solve. It's a problem that we can solve.
+We need to solve this problem using a simple solution. Suppose we would have to buy 1 books. This is why we need to keep 2 books in the library.
+A second"
+P02-COT,P02,Chain-of-Thought,Explain using concise steps why print(name) can cause a NameError when name has not been defined. End with a simple fix.,"It is easy to understand the syntax of the name and when the process is being run.
+
+The syntax of the name and the process is as follows:
+<name> name = name</name>
+<name> name = name</name>
+<name> name = name</name>
+<name> name = name</name>
+<"

@@ -1,0 +1,15 @@
+question_id,question,expected_answer,normal_prompt_response,chain_of_thought_response,normal_response_length,cot_response_length
+R01,A student has 8 notebooks and buys 5 more. Then 3 are given away. How many notebooks remain?,10,,"For example, a student has 9 notebooks. They are not the same size as their parents.
+
+
+
+We need to make sure that, in the future, all notebooks will be hand-crafted. And that, in the future, all notebooks will be hand-crafted. And that,",0,42
+R02,A shop has 20 pens. It sells 7 pens in the morning and 5 pens in the evening. How many pens remain?,8,10 pens in the morning. How many pens remain? I have a dozen. I have a dozen. I will have to fill them up. I will have to fill them up. I will have to fill them up. I will have to fill them up. I will have to fill them up,"We are very grateful to the SABE Community for helping us put together our solution to give the final answer to this question.
+You can see the solution below:
+We are very grateful to the SABE Community for helping us put together our solution to give the final",52,48
+R03,A person has 15000 rupees and spends 4000 on rent and 2500 on food. How much money remains?,8500,"The answer is as follows:
+The owner of the house is of a good standing (or a good fortune).
+The owner of the house is a good standing (or a good fortune). The owner of the house is a good standing (or a good fortune). The owner of the house","The question is: If you have a job that requires money, how will you spend it?
+The answer is: The person who does not require money will spend it.
+The answer is: The person who does not require money will spend it.
+The answer is:",50,45

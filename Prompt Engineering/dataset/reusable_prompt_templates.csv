@@ -1,0 +1,4 @@
+template_id,application,template
+T01,Education,You are a {role}. Explain {topic} to a {audience}. Give a simple explanation and one example.
+T02,Customer Support,"You are a customer support assistant. A customer says: {customer_problem}. Respond politely, identify the issue, and suggest the next step."
+T03,Programming,You are a programming teacher. Explain {programming_topic} to a beginner. Include a short example and a simple solution.

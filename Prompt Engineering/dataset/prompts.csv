@@ -1,0 +1,61 @@
+prompt_id,problem_id,technique,prompt
+P01-ZS,P01,Zero-Shot,"Solve this problem clearly: A student has 5 books, buys 3 more, and gives away 2 books. How many books remain?"
+P02-ZS,P02,Zero-Shot,Explain why print(name) can raise a NameError in Python when name has not been defined.
+P01-OS,P01,One-Shot,"Example:
+
+Problem:
+A student has 4 books, buys 2 more, and gives away 1 book.
+
+Answer:
+4 + 2 - 1 = 5 books.
+
+Now solve:
+
+A student has 5 books, buys 3 more, and gives away 2 books.
+How many books remain?"
+P02-OS,P02,One-Shot,"Example:
+
+Code:
+print(age)
+
+Explanation:
+If age has not been defined, Python raises NameError
+because the variable does not exist.
+
+Now explain:
+
+Why can print(name) raise NameError when name has not
+been defined?"
+P01-FS,P01,Few-Shot,"Solve the question using the examples below.
+
+Example 1:
+A student has 5 books, buys 2 more, and gives away 1.
+Calculation: 5 + 2 - 1 = 6 books.
+
+Example 2:
+A student has 10 books, buys 3 more, and gives away 4.
+Calculation: 10 + 3 - 4 = 9 books.
+
+Now solve:
+
+A student has 5 books, buys 3 more, and gives away 2 books.
+How many books remain?"
+P02-FS,P02,Few-Shot,"Explain the Python error using the examples below.
+
+Example 1:
+Code: print(age)
+Explanation: NameError occurs if age was never defined.
+
+Example 2:
+Code: print(total)
+Explanation: NameError occurs if total does not exist
+in the current scope.
+
+Now explain:
+
+Why can print(name) raise NameError when name has not
+been defined?"
+P01-ROLE,P01,Role Prompting,"You are a Mathematics Teacher. Explain to a beginner how to solve this problem: A student has 5 books, buys 3 more, and gives away 2 books. How many books remain?"
+P02-ROLE,P02,Role Prompting,You are a Python Programming Teacher. Explain simply why print(name) can cause a NameError when name has not been defined. Give a simple example.
+P01-COT,P01,Chain-of-Thought,"Solve this problem using concise solution steps and then give the final answer: A student has 5 books, buys 3 more, and gives away 2 books. How many books remain?"
+P02-COT,P02,Chain-of-Thought,Explain using concise steps why print(name) can cause a NameError when name has not been defined. End with a simple fix.

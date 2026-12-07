@@ -1,0 +1,59 @@
+problem_id,domain,technique,response_length,response
+P01,Education,Zero-Shot,64,"How many books do they need to?
+
+
+
+This article also appears in our May issue of The Art of the Universe.
+
+Do you know what it takes to become an artist?
+How do you manage to get a book published? How do you manage to earn a living on your own, and where does this come from?
+If you're working at a music festival,"
+P01,Education,One-Shot,51,"2 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 + 2 = 5 books.
+Answer:
+1 +"
+P01,Education,Few-Shot,59,"This is a simple math problem and you can solve it yourself.
+The solution is simple:
+A student has 5 books, buys 3 more, and gives away 1.
+Calculation: 10 + 3 - 4 = 9 books.
+Example 3:
+A student has 5 books, buys 3 more, and gives away 2 books.
+Calculation: 10 + 3 - 4 ="
+P01,Education,Role Prompting,70,How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name? How many books have the same name?
+P01,Education,Chain-of-Thought,68,"The problem is that the library is not able to maintain enough libraries to keep the books up and running. This is a problem that we can't even solve. It's a problem that we can solve.
+We need to solve this problem using a simple solution. Suppose we would have to buy 1 books. This is why we need to keep 2 books in the library.
+A second"
+P02,Programming,Zero-Shot,0,
+P02,Programming,One-Shot,61,"Because name is an object which has been defined.
+Because name is an object which has been defined.
+Now explain:
+Here is an example of a Python function:
+print(name)
+This function also has a value because it is a function which has been defined.
+In Python, the function is called by an expression, or an expression.
+There is a variable which"
+P02,Programming,Few-Shot,59,"This is not a problem, but a problem for python's Python programmers.
+If you see that the above example is a case where the value of name is a parameter, or is an argument, it is a function that has a value. If the object has a value, it is called by name.
+Example 3:
+Code: print(total)
+Explanation: Name"
+P02,Programming,Role Prompting,0,
+P02,Programming,Chain-of-Thought,45,"It is easy to understand the syntax of the name and when the process is being run.
+
+The syntax of the name and the process is as follows:
+<name> name = name</name>
+<name> name = name</name>
+<name> name = name</name>
+<name> name = name</name>
+<"
