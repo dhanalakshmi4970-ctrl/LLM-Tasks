@@ -1,0 +1,6 @@
+pair_id,sentence_1_id,sentence_1,sentence_2_id,sentence_2,cosine_similarity
+1,10,Renewable energy can help reduce environmental pollution.,20,Electric vehicles can reduce dependence on fossil fuels.,0.5847058
+2,2,Machine learning is a branch of artificial intelligence.,3,Deep learning uses neural networks to learn from data.,0.56865126
+3,1,Artificial intelligence is transforming many industries.,2,Machine learning is a branch of artificial intelligence.,0.55383223
+4,8,Climate change is affecting weather patterns around the world.,9,Scientists study the atmosphere to understand climate change.,0.54110825
+5,11,Football is one of the most popular sports in the world.,12,Cricket is widely followed by millions of fans.,0.5344082

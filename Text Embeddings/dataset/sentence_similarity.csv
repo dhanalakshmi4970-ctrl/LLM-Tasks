@@ -1,0 +1,16 @@
+pair_id,sentence_1_id,sentence_1,sentence_2_id,sentence_2,cosine_similarity
+1,10,Renewable energy can help reduce environmental pollution.,20,Electric vehicles can reduce dependence on fossil fuels.,0.5847058
+2,2,Machine learning is a branch of artificial intelligence.,3,Deep learning uses neural networks to learn from data.,0.56865126
+3,1,Artificial intelligence is transforming many industries.,2,Machine learning is a branch of artificial intelligence.,0.55383223
+4,8,Climate change is affecting weather patterns around the world.,9,Scientists study the atmosphere to understand climate change.,0.54110825
+5,11,Football is one of the most popular sports in the world.,12,Cricket is widely followed by millions of fans.,0.5344082
+6,16,The university library contains thousands of books.,17,Reading books can improve knowledge and vocabulary.,0.47389913
+7,11,Football is one of the most popular sports in the world.,15,Sports can improve physical fitness and teamwork.,0.43866634
+8,4,Python is a popular programming language for artificial intelligence.,5,Students use online platforms to learn programming skills.,0.40379113
+9,1,Artificial intelligence is transforming many industries.,3,Deep learning uses neural networks to learn from data.,0.3997387
+10,7,Heavy rainfall caused flooding in several areas.,8,Climate change is affecting weather patterns around the world.,0.35193545
+11,6,The weather is sunny and pleasant today.,7,Heavy rainfall caused flooding in several areas.,0.20604867
+12,18,The restaurant serves fresh food to its customers.,19,The new smartphone has a powerful processor and camera.,0.13933219
+13,3,Deep learning uses neural networks to learn from data.,16,The university library contains thousands of books.,0.10439924
+14,1,Artificial intelligence is transforming many industries.,18,The restaurant serves fresh food to its customers.,0.06478499
+15,11,Football is one of the most popular sports in the world.,18,The restaurant serves fresh food to its customers.,-0.010150861
