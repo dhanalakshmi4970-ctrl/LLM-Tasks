@@ -1,0 +1,6 @@
+Original Text,BERT Tokens,GPT-2 Tokens,BERT Count,GPT-2 Count
+i am learning artificial intelligence,i am learning artificial intelligence,i Ġam Ġlearning Ġartificial Ġintelligence,5,5
+machine learning is interesting,machine learning is interesting,machine Ġlearning Ġis Ġinteresting,4,4
+natural language processing uses text data,natural language processing uses text data,natural Ġlanguage Ġprocessing Ġuses Ġtext Ġdata,6,6
+bert is a powerful language model,bert is a powerful language model,bert Ġis Ġa Ġpowerful Ġlanguage Ġmodel,6,6
+gpt models can generate text,gp ##t models can generate text,g pt Ġmodels Ġcan Ġgenerate Ġtext,6,6

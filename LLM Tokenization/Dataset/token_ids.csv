@@ -1,0 +1,6 @@
+Original Text,BERT Tokens,BERT Token IDs,GPT-2 Tokens,GPT-2 Token IDs
+i am learning artificial intelligence,i am learning artificial intelligence,"[1045, 2572, 4083, 7976, 4454]",i Ġam Ġlearning Ġartificial Ġintelligence,"[72, 716, 4673, 11666, 4430]"
+machine learning is interesting,machine learning is interesting,"[3698, 4083, 2003, 5875]",machine Ġlearning Ġis Ġinteresting,"[30243, 4673, 318, 3499]"
+natural language processing uses text data,natural language processing uses text data,"[3019, 2653, 6364, 3594, 3793, 2951]",natural Ġlanguage Ġprocessing Ġuses Ġtext Ġdata,"[11802, 3303, 7587, 3544, 2420, 1366]"
+bert is a powerful language model,bert is a powerful language model,"[14324, 2003, 1037, 3928, 2653, 2944]",bert Ġis Ġa Ġpowerful Ġlanguage Ġmodel,"[4835, 318, 257, 3665, 3303, 2746]"
+gpt models can generate text,gp ##t models can generate text,"[14246, 2102, 4275, 2064, 9699, 3793]",g pt Ġmodels Ġcan Ġgenerate Ġtext,"[70, 457, 4981, 460, 7716, 2420]"
